@@ -3,6 +3,9 @@
 from aiohttp import web
 from plugins import web_server
 
+import pyrogram.utils
+
+pyrogram.utils.MIN_CHANNEL_ID = -1002471464383 #add your channel I'd here start with -100
 import pyromod.listen
 from pyrogram import Client
 from pyrogram.enums import ParseMode
